@@ -1,6 +1,6 @@
 # Multi-Tenant SaaS Data Isolation Pipeline with AWS IAM & Row-Level Security
 
-> **New here? Start with the [step-by-step guide](docs/STEP-BY-STEP.md).** It walks through prerequisites, setup, building each component, deploying, verifying, troubleshooting and adapting the project to your own.
+> **New here? Start with the [step-by-step guide](docs/STEP-BY-STEP.md)** and the **[hands-on walkthrough](docs/WALKTHROUGH.md).** The guide walks through prerequisites, setup, building each component, deploying, verifying, troubleshooting and adapting the project to your own.
 
 Tenant isolation enforced in the database: PostgreSQL row-level security keyed on a session variable, a connection wrapper that always sets it, and a policy linter.
 
